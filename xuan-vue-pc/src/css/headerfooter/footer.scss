@@ -1,0 +1,47 @@
+.vue {
+    text-align: center;
+    background-color: rgb(247, 249, 255);
+
+    .footer {
+
+        .menu {
+            .item {
+                margin-right: 20px;
+
+                .name:hover {
+                    transition: .3s;
+                    color: rgb(87, 163, 243) !important;
+                }
+            }
+        }
+
+        .copy {
+            margin-top: 5px;
+
+            .name:hover {
+                transition: .3s;
+                color: rgb(87, 163, 243) !important;
+            }
+
+            .bei {
+                color: rgb(87, 163, 243) !important;
+            }
+        }
+    }
+}
+
+a {
+    color: rgb(80, 80, 80) !important;
+}
+
+.active {
+    font-weight: bold;
+    color: rgb(101, 186, 255) !important;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.exact-active {
+    font-weight: bold;
+    color: rgb(101, 186, 255) !important;
+    background-color: rgba(255, 255, 255, 0.5);
+}
